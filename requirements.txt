@@ -1,0 +1,10 @@
+streamlit
+python-dotenv
+jsonschema
+python-docx
+google-genai
+langchain
+langchain-community
+langchain-groq
+groq
+faiss-cpu
